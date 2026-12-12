@@ -1,0 +1,29 @@
+{
+ "name": "LuxLog lighting survey",
+ "short_name": "LuxLog",
+ "description": "Lighting survey with JIS Z9110 and OSHA checks. Developed by Vihindu Jayawardena.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#05181a",
+ "theme_color": "#08363a",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
